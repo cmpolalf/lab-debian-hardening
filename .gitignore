@@ -1,0 +1,25 @@
+# Datos locales del laboratorio
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+*.evtx
+*.dump
+*.sql
+*.bak
+*.zip
+*.tar
+*.tar.gz
+*.img
+*.iso
+*.pcap
+*.pcapng
+*.csv
+*.jsonl
+capturas-privadas/
+salidas/
+backups/
+volcados/
