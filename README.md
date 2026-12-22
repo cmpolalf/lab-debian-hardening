@@ -22,6 +22,7 @@ Los valores son históricos y proceden del resumen conservado del laboratorio. L
 | Pi-hole | DNS de laboratorio, actualización y estado del servicio |
 | Cockpit | Administración de servicios y revisión del servidor |
 | Tailscale | Acceso privado desde dispositivos autorizados |
+| GLPI 12.0.3 | Instalación sobre Apache, PHP 8.4 y MariaDB 11.8; categorías, roles y tickets de prueba pendientes |
 | Uptime Kuma | Comprobación de disponibilidad y arranque tras el reinicio |
 | Lynis | Auditoría, evaluación de hallazgos y seguimiento de acciones |
 
@@ -49,10 +50,10 @@ El esquema representa los componentes descritos en el registro histórico, con c
 
 ## Próximos pasos
 
-- Comprobar la restauración de las copias de seguridad.
+- Crear las copias de seguridad y comprobar su restauración.
 - Verificar la reserva de dirección y el uso de Pi-hole como DNS desde un cliente de prueba.
 - Repetir la auditoría Lynis y contrastar el estado de cada sugerencia.
-- Verificar la configuración y las prácticas de helpdesk de GLPI en el laboratorio.
+- Configurar GLPI para practicar helpdesk: categorías, roles y tickets.
 
 El material corresponde a prácticas de aprendizaje personales. Las operaciones de la guía se plantean para máquinas propias o autorizadas y deben ajustarse a cada entorno. Consulta también las comprobaciones y limitaciones de las evidencias.
 
